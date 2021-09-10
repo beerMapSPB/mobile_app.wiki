@@ -1,1 +1,1 @@
-Welcome to the mobile_app wiki!
+* [Инструкция по скачиванию APK файла для Android](Download-APK)
